@@ -1,0 +1,5 @@
+SpeechRecognition==3.18.0
+PyAudio==0.2.14
+pyttsx3==2.99
+requests==2.34.2
+google-genai==3.8.0

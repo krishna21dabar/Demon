@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+virenv/
+virenv313/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Personal persistent memory
+memory.json
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
