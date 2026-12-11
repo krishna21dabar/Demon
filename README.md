@@ -87,7 +87,7 @@ Demon/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/krishna21dabar/Demon.git
 cd Demon
 ```
 
