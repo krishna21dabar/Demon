@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" alt="Demon AI Desktop Assistant Banner" width="100%">
+</p>
+
 # Demon — Personal AI Desktop Assistant
 
 Demon is a Python-based, voice-controlled personal desktop assistant designed to perform PC automation, retrieve information from the internet, interact through AI-powered conversations, and maintain persistent user memory.
