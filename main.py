@@ -4,7 +4,7 @@ from src.command_processor import process_command, respond
 
 EXIT_COMMANDS = ["exit", "quit", "goodbye"]
 SLEEP_COMMANDS = ["deactivate", "go to sleep", "that's all", "stop"]
-WAKE_WORDS = ["hey demon", "hello demon", "wake up demon", "bahan chod", "wake up", "demon"]
+WAKE_WORDS = ["hey demon", "hello demon", "wake up demon", "wake up", "demon"]
 
 respond("Hii I am Demon, your personal assistant. Say my wake word whenever you need my assistance.")
 
