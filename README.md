@@ -74,6 +74,8 @@ Demon/
 │   ├── speech.py
 │   └── weather.py
 │
+├── banner.png
+├── LICENSE
 ├── main.py
 ├── requirements.txt
 ├── README.md
